@@ -12,3 +12,7 @@ class Form1(Form1Template):
     media_obj = anvil.server.call('gen_gantt')
     self.image_1.source = media_obj
     self.download_link.url = media_obj
+
+  def download_link_click(self, **event_args):
+    """This method is called when the link is clicked"""
+    pass
