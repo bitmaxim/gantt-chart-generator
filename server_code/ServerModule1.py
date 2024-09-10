@@ -31,5 +31,6 @@ def gen_gantt():
   df['task_duration'] = df['days_to_end'] - df['days_to_start'] + 1  # to include also the end date
   df['completion_days'] = df['completion_frac'] * df['task_duration']
   plt.barh(y=df['task'], width=df['task_duration'], left=df['days_to_start'])
+  plt.gca().invert_yaxis()
   return anvil.mpl_util.plot_image()
   
