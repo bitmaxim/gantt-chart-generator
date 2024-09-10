@@ -38,7 +38,7 @@ def gen_gantt():
   plt.gca().invert_yaxis()
   plt.grid()
   xticks = np.arange(start=0, stop=9)
-  ax.set_xticks(xticks, labels=['Q1', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6', 'Q7', 'Q8', ' '])
+  ax.set_xticks(xticks, labels=['              Q1', '             Q2', '             Q3', '             Q4', '             Q5', '             Q6', '             Q7', '             Q8', ' '])
   # ax.set_xticklabels(('Q1', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6', 'Q7', 'Q8'))
   return anvil.mpl_util.plot_image()
   
