@@ -1,5 +1,13 @@
 components:
-- components: []
+- components:
+  - layout_properties: {grid_position: 'XCFLNB,DEQJTX'}
+    name: image_1
+    properties: {}
+    type: Image
+  - layout_properties: {grid_position: 'LJUZOB,SYEFNS'}
+    name: download_link
+    properties: {text: Download}
+    type: Link
   layout_properties: {slot: default}
   name: content_panel
   properties: {col_widths: '{}'}

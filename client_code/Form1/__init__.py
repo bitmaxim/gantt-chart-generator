@@ -9,4 +9,6 @@ class Form1(Form1Template):
     self.init_components(**properties)
 
     # Any code you write here will run before the form opens.
-    anvil.server.call('gen_gantt')
+    media_obj = anvil.server.call('gen_gantt')
+    self.image_1.source = media_obj
+    self.download_link.url = media_obj

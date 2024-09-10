@@ -12,6 +12,7 @@ import anvil.server
 #   print("Hello, " + name + "!")
 #   return 42
 #
+import anvil.mpl_util
 import pandas as pd
 import numpy as np
 import matplotlib
@@ -30,5 +31,5 @@ def gen_gantt():
   df['task_duration'] = df['days_to_end'] - df['days_to_start'] + 1  # to include also the end date
   df['completion_days'] = df['completion_frac'] * df['task_duration']
   plt.barh(y=df['task'], width=df['task_duration'], left=df['days_to_start'])
-  plt.show()
+  return anvil.mpl_util.plot_image()
   
